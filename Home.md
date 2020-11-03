@@ -13,4 +13,4 @@ Welcome to the js-project wiki!
   - Appear from 4 sides of the screen
 
 ## Wireframe
-![](https://github.com/jmcbgaston/js_project/blob/main/Homepage.png)
+![](https://github.com/jmcbgaston/js_project/blob/main/images/Homepage.png)
